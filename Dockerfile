@@ -1,4 +1,4 @@
-FROM amazon/aws-cli:2.42.7
+FROM amazon/aws-cli:2.43.1
 
 USER root
 RUN yum install -y shadow-utils
