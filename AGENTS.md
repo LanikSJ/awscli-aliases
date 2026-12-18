@@ -36,6 +36,9 @@ awscli-aliases provides convenient aliases and shortcuts for AWS CLI operations.
 - Use the conventional commit format: `type(scope): description`
 - Common types: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `ci`
 - Commit descriptions should be a bullet list of changes made
+- Bullet lines in commit messages may be unlimited width
+- Keep each commit bullet on a single line; the 80-character
+  line limit applies to markdown files, not commit messages
 - Example:
 
   ```text
